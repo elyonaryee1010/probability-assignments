@@ -1,0 +1,12 @@
+blue_ball = 6
+red_ball = 1
+white_ball = 3
+total = 3
+
+print("Probability of having picking a white in the first round and then picking it again.")
+def winning_chances():
+    winning_chances = white_ball -2 +1 /total
+    print(winning_chances)
+    
+winning_chances()
+
