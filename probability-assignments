@@ -10,3 +10,21 @@ def winning_chances():
     
 winning_chances()
 
+#--Bayes Therorem After-class activity--
+print("PTF")
+heads = 1
+tails = 2
+total = 2
+
+#--Calculating probability of 2 heads:
+calcu_2_heads = heads+1/2
+print(calcu_2_heads)
+
+#--Calculating probability of 4 heads:
+calcu_4_heads = tails-1/2
+print(calcu_4_heads)
+
+--Probability of them being together:
+probability = calcu_2_heads*calcu_4_heads
+
+print(probability)
