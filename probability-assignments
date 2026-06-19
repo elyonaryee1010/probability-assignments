@@ -28,3 +28,12 @@ print(calcu_4_heads)
 probability = calcu_2_heads*calcu_4_heads
 
 print(probability)
+
+#Calculating the probability of rain
+import scipy.stats as stats
+
+prob1 = stats.poisson.pmf(10,12)
+print("Rain expected in 30 days", prob1)
+
+prob2 = stats.poisson.pmf(12,12) + stats.poisson.pmf(13,12) + stats.poisson.pmf(14,12) + stats.poisson.pmf(15,12) + stats.poisson.pmf(16,12) + stats.poisson.pmf(17,12) + stats.poisson.pmf(18,12)
+print("Rain expected from 12-18 days", prob2)
