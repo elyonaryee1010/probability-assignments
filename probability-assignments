@@ -37,3 +37,36 @@ print("Rain expected in 30 days", prob1)
 
 prob2 = stats.poisson.pmf(12,12) + stats.poisson.pmf(13,12) + stats.poisson.pmf(14,12) + stats.poisson.pmf(15,12) + stats.poisson.pmf(16,12) + stats.poisson.pmf(17,12) + stats.poisson.pmf(18,12)
 print("Rain expected from 12-18 days", prob2)
+
+#Central Limit Thereom Assingment
+
+import random
+
+print("Central Limit Therorem")
+print("First we roll a die and we get this sequence: 1,0,1,1,0 Now, you're going to let the robot calculate the CLT, and after that it'll graph it.")
+user_input = (input("Type 'g':"))
+
+sequence_one = 1
+sequence_two = 0
+sequence_three = 1
+sequence_four = 1
+sequence_five = 0
+total = 4
+
+if user_input == 'g':
+    for i in range(1000):
+        first_step = (sequence_one+sequence_two+sequence_three+sequence_four+sequence_five)
+        robot_num = random.choices([0,1])
+        
+        last_step = first_step/total
+    
+    print(last_step)
+    
+    plt.histogram(color='red',edgcolor='black')
+    plt.title("CLT")
+    plt.xlabel("")
+    plt.ylabel("")
+    plt.show()
+    
+    
+
